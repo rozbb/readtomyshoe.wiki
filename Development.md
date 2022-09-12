@@ -35,7 +35,18 @@ Running `scripts/dev.sh` will run the server in "development mode". The server w
 PYTHONPATH=. ./bin/trafilatura
 ```
 
-# How it works
+# Accessibility
+
+In order to do dev work on RTMS, you have to pay attention to web accessibility. This can be difficult to get started with, and I'm no expert myself. A brief list of tips to get started:
+
+* Read the [WCAG intro to web accessibility](https://www.w3.org/WAI/fundamentals/accessibility-intro/) and click around. There's lots of good resources.
+* Learn how to use your computer's screen reader and start using it when testing RTMS.
+    * On macOS and iOS you'd use [Voiceover](https://support.apple.com/guide/voiceover/welcome/mac) with Safari. macOS has a great tutorial that will automatically initiate when you turn on Voiceover for the first time
+    * On Windows you'd use [JAWS](https://www.freedomscientific.com/products/software/jaws/) or [NVDA](https://www.nvaccess.org/) screen readers. I don't have experience with these myself.
+    * On Android, you'd use [TalkBalk](https://support.google.com/accessibility/android/answer/6007100?hl=en). I also have no experience with this myself.
+* Use the [Lighthouse](https://medium.com/accessibility-a11y/do-an-accessibility-audit-using-google-chrome-lighthouse-30ff7887901c) tab in Chrome dev tools, or click around the [Accessibility Inspector](https://firefox-source-docs.mozilla.org/devtools-user/accessibility_inspector/index.html) in Firefox dev tools.
+
+# RTMS technical overview
 
 I don't have a huge amount of documentation on how RTMS works right now. But there's an attempt at a high level overview. See the diagram below.
 
