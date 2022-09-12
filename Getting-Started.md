@@ -18,7 +18,7 @@ Here we describe how to install ReadToMyShoe to a local folder on your machine.
 2. Step into the directory: `cd readtomyshoe`
 3. Install `trafilatura`, the Python-based article text extraction utility: `pip3 install trafilatura -t python_deps`.
     * Note: for this you need Python 3 installed. To install `pip3` on a Mac: `brew install python3` (this requires [Homebrew](https://brew.sh/)). On Ubuntu: `sudo apt-get install python3-pip`.
-4. Install OpenSSL. On Ubuntu and Debian, run `sudo apt-get install libssl-dev`. On Mac, run `brew install openssl`.
+4. Install OpenSSL and pkg-config. On Ubuntu and Debian, run `sudo apt-get install libssl-dev pkg-config`. On Mac, run `brew install openssl pkg-config`.
 5. Make sure you have rustup installed. Follow the directions [here](https://rustup.rs/). Make sure to add `$HOME/.cargo/bin` to your `PATH`.
 6. Install the WASM target so Rust knows how to output code for the browser: `rustup target add wasm32-unknown-unknown`
 7. Install `trunk`, a utility that packages the website's frontend assets: `cargo install trunk`
