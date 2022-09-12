@@ -64,6 +64,8 @@ To run the server, first make sure you're in `readtomyshoe/`. Then run `./script
 
 To change these defaults, open up `prod.sh` and edit the flags. All the flag documentation is in there.
 
+**NOTE:** If you run ReadToMyShoe on your local network or generally without HTTPS, most web browsers will NOT cache anything. This is because Service Workers are only allowed in "secure contexts" (meaning via HTTPS or on localhost).
+
 # HTTPS
 
 If you want to expose your instance to the internet, you probably want to set up an HTTPS reverse proxy (ie a public HTTPS server the points to your local ReadToMyShoe instance). Some options:
