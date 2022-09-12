@@ -34,7 +34,9 @@ ReadToMyShoe uses Google Cloud for text-to-speech services. In order to get up a
 * Make a [Google Cloud](https://cloud.google.com) account.
 * You will have to set up [billing](https://console.cloud.google.com/billing).
 * Create a [new project](https://console.cloud.google.com/projectcreate)
-* Back in [billing](https://console.cloud.google.com/billing), go to "Budgets & Alerts" and make a new budget. This will prevent any unexpected charges from accumulating on your account.
+* Set up alerts and quotas to limit unexpected charges on your account:
+    * Go to the [API Quotas](https://console.cloud.google.com/apis/api/texttospeech.googleapis.com/quotas) page, select the quota of "Count of characters in all requests per minute", and click Edit Quotas. You can set this number to something much lower than 500,000. Most articles won't exceed 20,000 characters. If a hacker got your API key, a 500k cap will cost you up to $8/min for every minute you don't revoke the key.
+    * Set budget alerts. Back in [billing](https://console.cloud.google.com/billing), go to "Budgets & Alerts" and make a new budgets with whatever alerts you want. This will let you know if you're spending too much money.
 * Now we have to make an API key. Go to the [credentials page](https://console.cloud.google.com/apis/credentials). Click "Create Credentials" at the top of the page and select "API Key"
 * You can copy the API key right now or click "Edit API key" and restrict its capabilities. To restrict:
     * Click "Edit API key"
