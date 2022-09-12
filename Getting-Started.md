@@ -60,7 +60,7 @@ Once everything is set up, updating is easy. Make sure you're in the `readtomysh
 
 To run the server, first make sure you're in `readtomyshoe/`. Then run `./scripts/prod.sh`. This will start the "production" version of the server. Production defaults:
 
-* Address: `localhost`. This means the server is not publicly addressable. Nobody on your network will be able to reach the server.
+* Address: `0.0.0.0`. **This means the server is publicly addressable**, i.e., anyone on your network (or on the internet, if you're not behind a router or firewall) can access your instance.
 * Port: 9382
 * Rate-limiting: None. **This means that anyone with access to your server can use your instance, and text-to-speech without any limits**. This can be expensive, so strongly consider either not publicizing your instance URL, setting up a budget in Google Cloud (explained [here](#google-cloud)), or setting a rate limit. For reference, an average size English news article is about 6500 characters.
 
