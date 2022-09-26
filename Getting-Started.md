@@ -22,8 +22,6 @@ Here we describe how to install ReadToMyShoe to a local folder on your machine.
 5. Make sure you have rustup installed. Follow the directions [here](https://rustup.rs/). Make sure to add `$HOME/.cargo/bin` to your `PATH`.
 6. Install the WASM target so Rust knows how to output code for the browser: `rustup target add wasm32-unknown-unknown`
 7. Install `trunk`, a utility that packages the website's frontend assets: `cargo install trunk`
-8. Install the WASM bindgen CLI: `cargo install -f --git "https://github.com/rustwasm/wasm-bindgen.git" --rev "e47dda5" wasm-bindgen-cli`
-    * **NOTE:** This specific installation mechanism is only necessary until a new version of the `web-sys` crate is cut. Once that happens, future versions of ReadToMyShoe will have compilation errors until you `cargo uninstall wasm-bindgen-cli`.
 
 We're nearly done. The last step is to get an API key for Google Cloud's text-to-speech and put it in the appropriate place so the `readtomyshoe/` server can find it.
 
