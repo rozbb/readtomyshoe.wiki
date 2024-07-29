@@ -71,6 +71,6 @@ To change these defaults, open up `prod.sh` and edit the flags. All the flag doc
 If you want to expose your instance to the internet, you probably want to set up an HTTPS reverse proxy (ie a public HTTPS server the points to your local ReadToMyShoe instance). Some options:
 
 * [Caddy reverse-proxy](https://caddyserver.com/).
-* Use nginx with certbot. [Tutorial](https://seanthegeek.net/1035/how-to-configure-a-nginx-reverse-proxy-with-lets-encrypt-certificates/).
+* Use nginx with certbot. [Tutorial](https://seanthegeek.net/1035/how-to-configure-a-nginx-reverse-proxy-with-lets-encrypt-certificates/). **NOTE:** You should set `client_max_body_size 100M;` in your nginx config. The nginx default max size for POSTs is 1MB, which is far too small for some web pages.
 
 In any of the options, make sure to point the reverse proxy at your local port 9382.
