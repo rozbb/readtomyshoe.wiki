@@ -64,6 +64,8 @@ To run the server, first make sure you're in `readtomyshoe/`. Then run `./script
 
 To change these defaults, open up `prod.sh` and edit the flags. All the flag documentation is in there.
 
+To change the log level, set the `RUST_LOG` environment variable to `readtomyshoe_server=X` where `X` can be `off`, `trace`, `debug`, `info`, `warn`,  or `error`. See [env-logger](https://docs.rs/env_logger/latest/env_logger/) docs for more info.
+
 **NOTE:** If you run ReadToMyShoe on your local network or generally without HTTPS, most web browsers will NOT cache anything. This is because Service Workers are only allowed in "secure contexts" (meaning via HTTPS or on localhost).
 
 # HTTPS
